@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.markdown-body {
+  @apply text-apple-text leading-relaxed;
+}
+.markdown-body h1 { @apply text-3xl font-bold mt-8 mb-4; }
+.markdown-body h2 { @apply text-2xl font-semibold mt-6 mb-3; }
+.markdown-body h3 { @apply text-xl font-semibold mt-5 mb-2; }
+.markdown-body p { @apply mb-4 text-[17px] leading-relaxed; }
+.markdown-body ul, .markdown-body ol { @apply mb-4 pl-6; }
+.markdown-body li { @apply mb-1; }
+.markdown-body a { @apply text-apple-blue hover:underline; }
+.markdown-body blockquote { @apply border-l-4 border-apple-blue pl-4 my-4 text-apple-text-secondary italic; }
+.markdown-body code { @apply bg-gray-100 rounded-md px-1.5 py-0.5 text-sm font-mono text-pink-600; }
+.markdown-body pre { @apply bg-gray-50 rounded-xl p-4 overflow-x-auto mb-4; }
+.markdown-body pre code { @apply bg-transparent p-0 text-gray-800; }
+.markdown-body img { @apply max-w-full rounded-xl my-4; }
+.markdown-body table { @apply w-full border-collapse mb-4; }
+.markdown-body th, .markdown-body td { @apply border border-gray-200 px-4 py-2 text-left; }
+.markdown-body th { @apply bg-gray-50 font-semibold; }
